@@ -1,0 +1,7 @@
+{
+  // Il gioco è solo file statici: nessun codice lato server.
+  "name": "briganti",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "briganti.coinback.page", "custom_domain": true }]
+}

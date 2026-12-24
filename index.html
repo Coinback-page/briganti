@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briganti</title>
+<meta name="claude:search" content="Un gioco narrativo in italiano sul brigantaggio dopo l'Unità, raccontato dalla voce di Carmine Crocco. Si legge, si sceglie come obbedire agli ordini e si impara a darne, frase per frase. Gli stessi fatti tornano in versioni contrastanti, con un archivio che separa il documentato dall'inventato. È un racconto a scelte, con la veste di una pagina stampata dell'Ottocento.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="testata senza-cursore" id="testata">
+  <div class="testata-dentro">
+    <p class="testata-nome"><span id="titolo-gioco">Briganti</span> <span id="capitolo" class="testata-capitolo"></span></p>
+    <nav class="testata-azioni" aria-label="Partita">
+      <button type="button" id="apri-indice" class="bottone-testata">Indice</button>
+      <button type="button" id="apri-scheda" class="bottone-testata" aria-haspopup="dialog">Taccuino<span id="novita" class="novita" hidden> · novità</span></button>
+      <button type="button" id="ricomincia" class="bottone-testata" aria-haspopup="dialog">Ricomincia</button>
+    </nav>
+  </div>
+  <div id="cursore" class="cursore" role="progressbar" aria-label="Avanzamento nel capitolo" aria-valuemin="1">
+    <span class="cursore-via"></span>
+  </div>
+</header>
+
+<main id="scena" class="scena" tabindex="-1"></main>
+
+<noscript><p class="scena">Per giocare serve JavaScript.</p></noscript>
+
+<!-- Il taccuino è un'agenda: i segnaposti sporgono dal foglio, una pagina alla volta. -->
+<dialog id="scheda" class="scheda" aria-labelledby="scheda-titolo">
+  <div id="segnaposti" class="segnaposti" role="tablist" aria-label="Pagine del taccuino"></div>
+  <div class="agenda">
+    <div class="foglio">
+      <div class="scheda-cima">
+        <h2 id="scheda-titolo">Taccuino</h2>
+        <button type="button" id="chiudi-scheda" class="bottone-testata">Chiudi</button>
+      </div>
+      <div id="scheda-corpo" class="scheda-corpo"></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="cartellino" class="cartellino" aria-labelledby="cartellino-nome">
+  <button type="button" id="chiudi-cartellino" class="bottone-testata">Chiudi</button>
+  <div id="cartellino-corpo" class="cartellino-corpo"></div>
+</dialog>
+
+<dialog id="conferma" class="conferma" aria-labelledby="conferma-titolo" aria-describedby="conferma-testo">
+  <h2 id="conferma-titolo"></h2>
+  <p id="conferma-testo"></p>
+  <div id="conferma-azioni" class="conferma-azioni"></div>
+</dialog>
+
+<dialog id="partita" class="conferma partita" aria-labelledby="partita-titolo">
+  <button type="button" id="chiudi-partita" class="bottone-testata">Chiudi</button>
+  <h2 id="partita-titolo"></h2>
+  <div id="partita-corpo"></div>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/content.js"></script>
+<!-- Un capitolo non ancora scritto semplicemente manca: la pagina va avanti. -->
+<script src="js/capitoli/c1.js"></script>
+<script src="js/capitoli/c2.js"></script>
+<script src="js/capitoli/c3.js"></script>
+<script src="js/capitoli/c4.js"></script>
+<script src="js/capitoli/c5.js"></script>
+<script src="js/capitoli/c6.js"></script>
+<script src="js/capitoli/c7.js"></script>
+<script src="js/capitoli/c8.js"></script>
+<script src="js/capitoli/c9.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
